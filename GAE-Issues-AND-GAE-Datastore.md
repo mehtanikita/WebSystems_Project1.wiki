@@ -5,7 +5,7 @@
 ## GAE Datastore
 * We are using Firestore databse to store, update, fetch or delete our tweets.
 * We have written a java class "DataStoreServlet.java" to do all our tweets related queries.
-* 
+* We have added the table and it's entities through this class only.
 
 ## Screenshots!!
 
@@ -13,11 +13,11 @@
 
 ![](https://github.com/mehtanikita/WebSystems_Project1/blob/master/src/main/webapp/Images/GAE1.PNG)
 
-### 2.Screenshot representing the GAE data store.
+### 2.Screenshot representing the GAE data store and it's entities.
 
 ![](https://github.com/mehtanikita/WebSystems_Project1/blob/master/src/main/webapp/Images/GAE2.PNG)
+There is one table called "tweet" and with 7 fields which are, first_name, last_name, picture, status, timestamp, user_id, visited_count. Here user_id is for database reference other than that, all the fields are displayed in the application.
 
-### 3.Screenshot representing the entities in the GAE data store.
+### 3.Screenshot representing the code movement to GAE..
 
-*******Specifiy in detail each Entity, all its Keys/properties, How data is added, updated and removed from datastore from your app or by you the admin. Specify Querries done from the app.********(needs to be done)
 ![](https://github.com/mehtanikita/WebSystems_Project1/blob/master/src/main/webapp/Images/GAE3.PNG)
