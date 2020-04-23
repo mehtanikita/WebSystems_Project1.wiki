@@ -1,6 +1,6 @@
 
 
-### YouTube URL : https://www.youtube.com/watch?v=I5iFSoXtKtg&feature=youtu.be
+### YouTube URL : https://youtu.be/I5iFSoXtKtg
 
 
 ### The above URL consists of a You Tube video with following contents : 
