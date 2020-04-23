@@ -18,7 +18,7 @@
 ![](https://github.com/mehtanikita/WebSystems_Project1/blob/master/src/main/webapp/Images/ShareOnFaceBook.PNG)
 
 ### 6. Screenshot demonstrating send direct message to your friend
-![](https://github.com/mehtanikita/WebSystems_Project1/blob/master/src/main/webapp/Images/SendDirectMessage.PNG)
+![](https://github.com/mehtanikita/WebSystems_Project1/blob/master/src/main/webapp/Images/SendDirectMessagetoFriend.PNG)
 
 ### 7. Screenshot demonstrating the workingof the application when messsage is sent.
 ![](https://github.com/mehtanikita/WebSystems_Project1/blob/master/src/main/webapp/Images/MessageSent.PNG)
