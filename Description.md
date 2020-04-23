@@ -9,7 +9,7 @@ Creating a Social Network Application on Facebook. This app will feature the non
 
 ### 2. Screenshots showing the history of commits 
 
-*************screenshot needed!!!!
+![](https://github.com/mehtanikita/WebSystems_Project1/blob/master/src/main/webapp/Images/CommitHistory.PNG)
 
 ###  3. List of java or jsp files
 **DataStoreServlet.java**
