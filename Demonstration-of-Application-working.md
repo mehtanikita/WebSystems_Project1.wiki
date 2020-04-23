@@ -3,6 +3,7 @@
 ## The below screenshots, demonstrate the working of the application created!!!
 
 ### 1. Screenshot of Home Screen of the Application.
+
 ![](https://github.com/mehtanikita/WebSystems_Project1/blob/master/src/main/webapp/Images/Home%20Screen.PNG)
 
 ### 2. Screenshot demonstrating te workingof the application when messsage is sent.
