@@ -30,6 +30,12 @@ This screenshot demonstrates how to send the direct message to your friend.
 This screenshot demonstrates the message is sent to a friend on facebook with URL.
 ![](https://github.com/mehtanikita/WebSystems_Project1/blob/master/src/main/webapp/Images/MessageSent.PNG)
 
-### 8.Tweets of friends
+### 8. Tweets of friends
 This screenshot demonstrates the tweets of your friends on facebook with their details.
 ![](https://github.com/mehtanikita/WebSystems_Project1/blob/master/src/main/webapp/Images/friendsTweet.PNG)
+
+### 9. Top tweets of users
+This screenshot demonstrates the top tweets of the user which means the most viewed/visited tweet. 
+![](https://github.com/mehtanikita/WebSystems_Project1/blob/master/src/main/webapp/Images/Top_tweets.png)
+
+
